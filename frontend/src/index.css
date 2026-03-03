@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  font-family: 'Space Grotesk', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  background-color: #05080f;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --airlock-bg-0: #05080f;
+  --airlock-bg-1: #0a1220;
+  --airlock-bg-2: #0f1b2e;
+  --airlock-line: rgba(132, 174, 220, 0.3);
+  --airlock-line-strong: rgba(152, 204, 255, 0.52);
+  --airlock-cyan: #76c7ff;
+  --airlock-mint: #72f4c6;
+  --airlock-amber: #ffbf6e;
+  --airlock-danger: #ff6f86;
+  --airlock-text: #e9f2ff;
+  --airlock-text-dim: #9eb3ce;
+  --bg-app: var(--airlock-bg-0);
+  --bg-sidebar: var(--airlock-bg-1);
+  --bg-panel: var(--airlock-bg-2);
+  --bg-panel-muted: #15253b;
+  --border-strong: rgba(148, 190, 236, 0.45);
+  --border-subtle: rgba(124, 160, 199, 0.24);
+  --text-primary: var(--airlock-text);
+  --text-muted: var(--airlock-text-dim);
+  --text-inverse: #f7fbff;
+  --accent-add: var(--airlock-mint);
+  --accent-del: var(--airlock-danger);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg-app);
+  overflow: hidden;
+  color: var(--text-primary);
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(118, 199, 255, 0.18), transparent 28%),
+    radial-gradient(circle at 86% 14%, rgba(114, 244, 198, 0.1), transparent 30%),
+    linear-gradient(180deg, rgba(5, 8, 15, 0.76), rgba(5, 8, 15, 0.96)),
+    linear-gradient(to right, rgba(139, 179, 220, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 179, 220, 0.05) 1px, transparent 1px);
+  background-size: auto, auto, auto, 28px 28px, 28px 28px;
+  mix-blend-mode: screen;
+  opacity: 0.44;
+  z-index: -2;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 30% 112%, rgba(118, 199, 255, 0.18), transparent 36%),
+    radial-gradient(circle at 72% 115%, rgba(255, 191, 110, 0.1), transparent 34%);
+  z-index: -1;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+code {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(118, 199, 255, 0.34);
+  border-radius: 999px;
+  border: 1px solid rgba(114, 244, 198, 0.2);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

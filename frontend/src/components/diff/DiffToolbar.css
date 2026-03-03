@@ -1,0 +1,75 @@
+.diff-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(132, 173, 215, 0.3);
+  background:
+    linear-gradient(180deg, rgba(9, 17, 30, 0.86), rgba(7, 13, 24, 0.86)),
+    radial-gradient(circle at 10% -60%, rgba(118, 199, 255, 0.16), transparent 70%);
+}
+
+.diff-toolbar-title {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.diff-toolbar-label {
+  font-size: 0.59rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgba(180, 198, 223, 0.9);
+}
+
+.diff-toolbar-file {
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: #eef4ff;
+  word-break: break-word;
+}
+
+.diff-toolbar-controls {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.diff-toggle {
+  border: 1px solid rgba(136, 176, 219, 0.42);
+  border-radius: 999px;
+  background: rgba(10, 20, 35, 0.84);
+  padding: 7px 12px;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #d8e8ff;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.diff-toggle:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: rgba(171, 212, 252, 0.74);
+}
+
+.diff-toggle.is-active {
+  border-color: rgba(114, 244, 198, 0.66);
+  background: rgba(19, 66, 55, 0.8);
+  color: #c8ffe1;
+}
+
+.diff-toggle:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+  transform: none;
+}
+
+@media (max-width: 720px) {
+  .diff-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
